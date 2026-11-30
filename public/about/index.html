@@ -192,11 +192,18 @@
 </main>
 
 <style>
+body {
+  margin: 0;
+  background: #1a1b26;
+  color: #c0caf5;
+}
+
 .px-about {
-  --px-accent: var(--accent, #a78bfa);
-  --px-muted: var(--muted, #929292);
-  --px-border: var(--border, rgba(128,128,128,.22));
-  color: var(--text, inherit);
+  --px-accent: var(--t-brand, #9ece6a);
+  --px-muted: var(--t-text-muted, #8b93b8);
+  --px-border: var(--t-border-subtle, #313244);
+  color: #c0caf5;
+  background: #1a1b26;
   max-width: 1080px;
   margin: 0 auto;
   padding: clamp(24px, 5vw, 64px) clamp(18px, 4vw, 42px);
@@ -306,7 +313,8 @@
   border-radius: 6px;
   padding: 5px 11px;
   font-size: 11px;
-  color: var(--px-muted);
+  color: #a9b1d6;
+  background: #242536;
 }
 
 .px-about-facts {
@@ -325,12 +333,14 @@
   padding: 20px;
   border: 1px solid var(--px-border);
   border-radius: 10px;
+  background: #202130;
 }
 
 .px-facts-grid strong {
   display: block;
   font-size: clamp(28px, 4vw, 42px);
   letter-spacing: -.05em;
+  color: #c0caf5;
 }
 
 .px-facts-grid span {
